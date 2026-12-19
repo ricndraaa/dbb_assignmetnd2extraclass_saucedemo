@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02-Sort_Price_Low_to_High</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>deec0b53-3717-40f8-b00b-2c1de6cc4c31</testCaseGuid>
+</TestCaseEntity>
